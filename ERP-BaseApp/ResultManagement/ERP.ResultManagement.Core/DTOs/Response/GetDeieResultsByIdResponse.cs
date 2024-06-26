@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 
 
-namespace ERP.ResultManagement.Core.DTOs.Request
+namespace ERP.ResultManagement.Core.DTOs.Response
 {
     public class GetDeieResultsByIdResponse
     {
